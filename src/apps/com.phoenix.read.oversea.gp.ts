@@ -13,12 +13,14 @@ export default defineGkdApp({
           activityIds: [
             'com.dragon.read.pages.main.MainFragmentActivity',
             'com.dragon.read.component.shortvideo.impl.ShortSeriesActivity',
+            'com.dragon.read.kmp.shortvideo.distribution.ShortSeriesKmpRankingActivity',
           ],
           matches:
             '@[clickable=true] > [visibleToUser=true][text="暂不开启"] <<n [vid="push_permission_bottom_v2_compose_view"]',
           snapshotUrls: [
             'https://i.gkd.li/i/34212912',
             'https://i.gkd.li/i/34348017',
+            'https://i.gkd.li/i/35658230',
           ],
         },
       ],
