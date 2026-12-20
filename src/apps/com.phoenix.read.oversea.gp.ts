@@ -48,5 +48,29 @@ export default defineGkdApp({
         },
       ],
     },
+    {
+      key: 3,
+      name: '评价提示',
+      rules: [
+        {
+          fastQuery: true,
+          swipeArg: {
+            start: {
+              x: 'screenWidth * 0.5',
+              y: 'screenHeight * 0.7',
+            },
+            end: {
+              x: 'screenWidth * 0.5',
+              y: 'screenHeight * 0.3',
+            },
+            duration: 300,
+          },
+          activityIds: 'com.dragon.read.pages.main.MainFragmentActivity',
+          matches:
+            '[desc="flip_up_continue"] <<n [vid="kmp_compose_view"][visibleToUser=true]',
+          snapshotUrls: 'https://i.gkd.li/i/36610831',
+        },
+      ],
+    },
   ],
 });
